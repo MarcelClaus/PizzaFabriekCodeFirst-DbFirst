@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="PizzaEfCodeFirst/PizzaEfCodeFirst.csproj" />
+  <Project Path="PizzaEfDbFirst/PizzaEfDbFirst.csproj" />
+</Solution>
