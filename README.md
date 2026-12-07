@@ -51,12 +51,9 @@ namespace PizzaEfDbFirst
     {
         static void Main(string[] args)
         {
-            using var db = new PizzafabriekContext();
+            using var db = new PizzafabriekContext(); # Hiermee roep je de klasse aan die C# code vertaalt naar SQL en andersom.
 
-            foreach (var pizza in db.Pizzas)
-            {
-                Console.WriteLine(pizza.PizzaNaam);
-            }
+            # Vul hier jouw code in
         }
     }
 }
@@ -112,11 +109,7 @@ namespace PizzaEfCodeFirst
         static void Main(string[] args)
         {
             using var db = new PizzaContext();
-
-            foreach (var pizza in db.Pizzas)
-            {
-                Console.WriteLine(pizza.PizzaNaam);
-            }
+            # Vul hier jouw code in.
         }
     }
 }
